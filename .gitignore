@@ -1,0 +1,19 @@
+# Mac OS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Scanner Generated Reports and Logs
+vulnerable_keys_report.csv
+scan_errors.log
+*.csv
+*.log
+
+# Temp/Cache Files
+.antigravitycli/
+.gemini/
+.agents/
+.idea/
+.vscode/
+*.tmp
+*.temp
